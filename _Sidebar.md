@@ -1,2 +1,5 @@
 _**Contacto:**_
-* **Email:**_ enriquewph@gmail.com_
+* **Email:** _enriquewph@gmail.com_
+* **Whatsapp:** _+54 9 351-633-4279_
+
+> _English / Spanish only._
