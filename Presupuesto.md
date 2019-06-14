@@ -1,0 +1,6 @@
+   **E**l presupuesto del proyecto se contabiliza en un archivo en Google Sheets. 
+Se puede acceder al mismo mediante el siguiente link:
+
+https://docs.google.com/spreadsheets/d/1yQr58QQjPjCAXd21hoYvRnsoahvgxzpxy6xp0W1nc9k/edit#gid=0
+
+Todos los precios estan en pesos argentinos.
