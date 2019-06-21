@@ -3,7 +3,7 @@
 _Bienvenido al proyecto_
 
 ## Equipo:
-Somos alumnos de 7mo año, del colegio Instituto Técnico Salesiano Villada, ubicado en la Ciudad de Córdoba, en Argentina.
+**S**omos alumnos de 7mo año, del colegio Instituto Técnico Salesiano Villada, ubicado en la Ciudad de Córdoba, en Argentina.
 
 
 * **Enrique Walter Philippeaux** - Project Manager - Programador - Diseñador Eléctrico
