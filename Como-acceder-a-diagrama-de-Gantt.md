@@ -1,3 +1,4 @@
+**P**asos a seguir para acceder al diagrama de Gantt utilizado para manejar los tiempos del proyecto
 1. Ingresar al siguiente link: https://live.ganttlab.org/?l=me
 2. Seleccionar el modo "acceso personal"
 
