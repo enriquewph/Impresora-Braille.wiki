@@ -16,7 +16,7 @@ _Bienvenido al proyecto_
 
 Cualquier donacion va a ser muy bienvenida, y bien invertida para desarrollar este proyecto.
 
-Titular: Enrique Walter Philippeaux
-CUIT/CUIL: 20 - 42693782 - 5
-Alias: enriquephilippeaux
-CBU: 14300017 - 13000693070014
+* Titular: Enrique Walter Philippeaux
+* CUIT/CUIL: 20 - 42693782 - 5
+* Alias: enriquephilippeaux
+* CBU: 14300017 - 13000693070014
