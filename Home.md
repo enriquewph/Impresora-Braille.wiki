@@ -11,3 +11,11 @@ _Bienvenido al proyecto_
 * **José Mora** - Investigación - Fabricación - Reviewer de documentación
 * **Lucas Davalle** - Programador - Fabricación - Tester - Diseñador Mecánico
 * **Maximiliano Rivadero** - Investigación - Fabricación - Cebador de mate
+
+## Donaciones:
+
+Cualquier donacion va a ser muy bienvenida, y bien invertida para desarrollar este proyecto.
+Titular: Enrique Walter Philippeaux
+CUIT/CUIL: 20 - 42693782 - 5
+Alias: enriquephilippeaux
+CBU: 14300017 - 13000693070014
