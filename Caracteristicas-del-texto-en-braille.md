@@ -23,5 +23,10 @@ Todas estas reglas se encuentran expresadas en el siguiente pdf:
 
 **H**ay que tener en cuenta que no todas las traducciones no son 100% acertadas, ya que las interpretaciones varian segun el contexto
 
+**Links Utiles**
 
 https://www.pharmabraille.com/pharmaceutical-braille/the-braille-alphabet/
+
+http://traductorbraille.com/
+
+http://traductorbraille.com/
