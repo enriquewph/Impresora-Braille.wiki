@@ -22,3 +22,6 @@ Todas estas reglas se encuentran expresadas en el siguiente pdf:
 **E**xisten diversor conversores online, pero el mas efectivo es https://www.brailletranslator.org/es.html
 
 **H**ay que tener en cuenta que no todas las traducciones no son 100% acertadas, ya que las interpretaciones varian segun el contexto
+
+
+https://www.pharmabraille.com/pharmaceutical-braille/the-braille-alphabet/
