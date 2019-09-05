@@ -1,4 +1,4 @@
-**T**odo el desarrollo electronico de las placas de llevo a cabo en EasyEDA. Se puede acceder a los archivos mediante el siguiente link: [EasyADE](https://easyeda.com/quique18c/impresora-braille-2019)
+**T**odo el desarrollo electronico de las placas de llevo a cabo en EasyEDA. Se puede acceder a los archivos mediante el siguiente link: [EasyEDA](https://easyeda.com/quique18c/impresora-braille-2019)
 
 ## Esquematico
 ![Esquematico 1](https://user-images.githubusercontent.com/50490452/64338676-bb035280-cfb8-11e9-9df9-227373a650bc.png)
