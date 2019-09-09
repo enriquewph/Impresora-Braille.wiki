@@ -5,3 +5,4 @@ Se puede acceder al mismo mediante el siguiente link:
 
 **T**odos los precios estan en pesos argentinos.
 
+![](https://github.com/enriquewph/Impresora-Braille/blob/master/Documentacion/flujos.jpg)
