@@ -5,5 +5,4 @@ Se puede acceder al mismo mediante el siguiente link:
 
 **T**odos los precios estan en pesos argentinos.
 
-![](https://user-images.githubusercontent.com/50490452/59940239-94f5f980-9430-11e9-8e80-4f427f816933.png)
-_(Imagen actualizada al dia 21/06/2019)_
+<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSdGpsbgntpn7EQvzDp5YnuC96QKxUwzTIJQ13AD2ZHPlfVVkwPHvXlwQYJW5wdvxXbXhQwkJ0IqDge/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
